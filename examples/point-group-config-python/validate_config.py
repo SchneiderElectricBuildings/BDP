@@ -2,8 +2,8 @@
 
 A point group is commissioned by uploading this file in the portal; the platform then
 returns an anomaly report. Every round trip through that loop costs you a day or more,
-and the mistakes that cause one are almost all mechanical — a missing field, a data type
-that is not one of the five allowed, an ExactType that is not a URI. Those can be caught
+and the mistakes that cause one are almost all mechanical (a missing field, a data type
+that is not one of the five allowed, an ExactType that is not a URI). Those can be caught
 locally in a second.
 
 Structural validation only. Confirming that ``Temperature_Sensor`` is a real Brick class
@@ -142,7 +142,7 @@ def validate(config) -> Report:
         return report
 
     # ReferenceIds share one namespace across equipment and points, and must be
-    # unique per Data Source — a duplicate silently rebinds telemetry to the wrong
+    # unique per Data Source; a duplicate silently rebinds telemetry to the wrong
     # point, which is far worse than a rejected upload.
     seen: dict[str, str] = {}
 
@@ -249,7 +249,7 @@ def main(argv: list[str] | None = None) -> int:
         points = sum(len(e.get("Points") or [])
                      for e in config.get("Equipments") or []
                      if isinstance(e, dict))
-        print(f"{args.config.name}: valid — {equipment_count} equipment, {points} point(s)")
+        print(f"{args.config.name}: valid ({equipment_count} equipment, {points} point(s))")
         return 0
 
     order = {ERROR: 0, WARNING: 1, INFO: 2}

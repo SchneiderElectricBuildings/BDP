@@ -73,10 +73,10 @@ The generated file is ready to inspect or edit:
   "name": "Meeting room dashboard",
   "expiresOn": "2026-10-16T12:00:00Z",
   "members": {
-    "buildings": ["4a69071c-0e9e-48e1-83b1-08dee815a849"],
-    "floors": ["d2f87591-91e7-4ee6-ab68-d7421026c05a"],
-    "spaces": ["48ae6a25-03e4-48ec-a205-e75ebbc8589c"],
-    "measurementValues": ["811da9be-694f-45da-a895-c884cdcac30d"]
+    "buildings": ["<REPLACE-WITH-BUILDING-ID>"],
+    "floors": ["<REPLACE-WITH-FLOOR-ID>"],
+    "spaces": ["<REPLACE-WITH-ROOM-OR-SPACE-ID>"],
+    "measurementValues": ["<REPLACE-WITH-MEASUREMENT-VALUE-ID>"]
   }
 }
 ```
@@ -131,10 +131,10 @@ X-Api-Version: 3.0
   "name": "Meeting room dashboard",
   "expiresOn": "2027-12-31T23:59:59Z",
   "members": {
-    "buildings": ["4a69071c-0e9e-48e1-83b1-08dee815a849"],
-    "floors": ["d2f87591-91e7-4ee6-ab68-d7421026c05a"],
-    "spaces": ["48ae6a25-03e4-48ec-a205-e75ebbc8589c"],
-    "measurementValues": ["811da9be-694f-45da-a895-c884cdcac30d"]
+    "buildings": ["<REPLACE-WITH-BUILDING-ID>"],
+    "floors": ["<REPLACE-WITH-FLOOR-ID>"],
+    "spaces": ["<REPLACE-WITH-ROOM-OR-SPACE-ID>"],
+    "measurementValues": ["<REPLACE-WITH-MEASUREMENT-VALUE-ID>"]
   }
 }
 ```

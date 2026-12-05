@@ -114,7 +114,7 @@ Here the list of each element at the root and their requirements.
 
 The specification's own table marks `ProtocolVersion` required, while the example file in the same specification omits it. The template includes it and the validator accepts either way, checking the value only when it is present. Include it.
 
-Any other top-level field is reported at `INFO` rather than rejected — an unrecognized field is usually a typo, but the platform may accept fields this validator has not been told about, and refusing them outright would be worse than mentioning them.
+Any other top-level field is reported at `INFO` rather than rejected. An unrecognized field is usually a typo, but the platform may accept fields this validator has not been told about, and refusing them outright would be worse than mentioning them.
 
 Here the list of each element part of the array `Equipments[]` and their requirements.
 

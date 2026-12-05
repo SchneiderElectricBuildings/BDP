@@ -1,6 +1,6 @@
 {
   "info": {
-    "_postman_id": "2f0a9c41-7d2e-4a1c-9b3e-6c5c1f0f8a10",
+    "_postman_id": "00000000-0000-0000-0000-000000000000",
     "name": "BDP - REST Quickstart",
     "description": "Makes one authenticated REST call to the Building Data Platform API using a Postman\nCollection (Postman Collection Format v2.1), with the token stored in your client's\nvault and the rest of each request built from collection variables. Import it into\nPostman, Insomnia, Bruno, or another compatible client: list organizations, list\nsites, then list buildings for one site.\n\nSetup:\n1. Import this collection (see docs/importing-api-collections.md).\n2. Store your token as a vault/secret entry named `BDP_API_TOKEN` in your client\n   (see docs/setup-credentials-api-clients.md). Requests reference it as\n   `{{vault:BDP_API_TOKEN}}`, never as a plain collection variable.\n3. Run `List Sites`, which copies a site id into the `siteId` variable, then run\n   `List Buildings by Site`.\n\nTokens are short-lived by design; re-copy a fresh one when calls start returning 401.",
     "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"

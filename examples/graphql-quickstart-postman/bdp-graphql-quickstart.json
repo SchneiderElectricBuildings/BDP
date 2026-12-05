@@ -1,6 +1,6 @@
 {
   "info": {
-    "_postman_id": "6f3a3b4e-0f1f-4b8f-9e4b-6d7d8f2a1c90",
+    "_postman_id": "00000000-0000-0000-0000-000000000000",
     "name": "BDP - GraphQL Quickstart",
     "description": "Checks an API token with REST, then introspects the live GraphQL schema with small focused queries. Import this collection into Postman, Insomnia, Bruno, or another compatible client. Store the token in the client's vault as BDP_API_TOKEN.",
     "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"

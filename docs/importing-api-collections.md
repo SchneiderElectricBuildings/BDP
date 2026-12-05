@@ -24,8 +24,7 @@ referenced from each of those examples instead of repeating the steps.
    The action is usually named **Import**. It is commonly available from a toolbar
    button, the File menu, or a workspace-level "+" menu.
 
-   > Screenshot placeholder — client import screen
-   > ![Import screen placeholder](assets/import-collection-open-dialog.png)
+   ![Client import screen](assets/import-collection-open-dialog.png)
 
 2. Select the collection file.
 
@@ -39,8 +38,7 @@ referenced from each of those examples instead of repeating the steps.
    workspace, not a shared/team one, so you do not accidentally share collection
    variables with teammates before you have set your own token.
 
-   > Screenshot placeholder — import confirmation with workspace selector
-   > ![Import confirmation placeholder](assets/import-collection-confirm.png)
+   ![Import confirmation with workspace selector](assets/import-collection-confirm.png)
 
 4. Open the imported collection and locate its variables.
 

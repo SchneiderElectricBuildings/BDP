@@ -7,17 +7,17 @@ served whether or not the token is good. So this checks the token separately, ag
 REST API on the same host, and reports the two answers separately.
 
 A gateway sits in front of the API and inspects requests before they reach it. A single
-large introspection query — the kind a GraphQL IDE issues automatically on connect — is
+large introspection query (the kind a GraphQL IDE issues automatically on connect) is
 refused there, which is why this asks in small pieces and reports honestly when a piece
 is refused. For exploratory querying, use the **Try it** playground on the Schneider
 Electric Exchange portal.
 
 Distinguishing the failure modes matters when something goes wrong:
 
-* HTTP 401 — the token is expired or malformed.
-* HTTP 403 returning an HTML error page — refused before the API saw it. The request
+* HTTP 401: the token is expired or malformed.
+* HTTP 403 returning an HTML error page: refused before the API saw it. The request
   never arrived, and your token was never examined.
-* HTTP 400 with a JSON ``errors`` array — the API answered. That is a real GraphQL
+* HTTP 400 with a JSON ``errors`` array: the API answered. That is a real GraphQL
   error, and the message tells you what is wrong.
 
 Usage:
@@ -125,7 +125,7 @@ def post(endpoint: str, token: str, query: str,
         raw = exc.read().decode(errors="replace")
         if "Application-Gateway" in raw:
             raise GatewayRefused(
-                f"HTTP {exc.code} from the gateway — the request never reached the API"
+                f"HTTP {exc.code} from the gateway; the request never reached the API"
             ) from exc
         try:
             payload = json.loads(raw)

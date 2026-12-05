@@ -1,4 +1,4 @@
-# Credentials — never commit. Copy the .env.template files and fill these in locally.
+# Credentials. Never commit. Copy the .env.template files and fill these in locally.
 .env
 .env.*
 !.env.template

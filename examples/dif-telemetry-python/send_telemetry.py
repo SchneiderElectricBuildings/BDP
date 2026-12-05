@@ -11,8 +11,8 @@ unchanged. So a successful POST is necessary and not by itself sufficient, and t
 script says so on every run rather than printing a reassuring "sent".
 
 That is also why it validates the payload locally first. Only the protocol-level
-mistakes can be caught here — a missing required field, a NotificationType the protocol
-does not define, a Value of a type the protocol does not allow. Whether an identifier
+mistakes can be caught here (a missing required field, a NotificationType the protocol
+does not define, a Value of a type the protocol does not allow). Whether an identifier
 exists, and whether the value suits the point it names, cannot be checked from the
 sending side at all. Catching the ones that can be caught is worth doing precisely
 because the platform will not report the rest.
@@ -79,7 +79,7 @@ def generate_sas_token(parts: dict, expiry_seconds: int = 3600) -> str:
         # parse_connection_string turns a malformed shape into one line; without this
         # a truncated paste got a base64 traceback that names nothing the reader set.
         raise SystemExit(
-            "SharedAccessKey in the connection string is not valid base64 — re-copy "
+            "SharedAccessKey in the connection string is not valid base64; re-copy "
             "the Primary Connection String from the portal"
         ) from exc
 
@@ -238,7 +238,7 @@ def main(argv: list[str] | None = None) -> int:
         print(f"could not reach {parts['HostName']}: {exc.reason}", file=sys.stderr)
         return 1
 
-    print(f"HTTP {status} — IoT Hub accepted the message.")
+    print(f"HTTP {status}. IoT Hub accepted the message.")
     print(f"  device      {parts['DeviceId']}")
     print(f"  source      {args.source_id}")
     print(f"  point group {args.point_group}")

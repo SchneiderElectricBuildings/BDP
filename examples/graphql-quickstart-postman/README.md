@@ -221,4 +221,4 @@ See [Troubleshooting](../../docs/troubleshooting.md) for the 403 distinction.
 - [Access Model and Permissions](../../docs/access-model-and-permissions.md)
 - [Consuming Data](../../docs/consuming-data.md)
 - [GraphQL Quickstart (Python)](../graphql-quickstart-python/README.md)
-- [GraphQL API (v1) on Exchange](https://exchange.se.com/devportal/?api=bdp-graphql-api-spec-v1&id=122362) — includes the **Try it** online editor
+- [GraphQL API (v1) on Exchange](https://exchange.se.com/devportal/?api=bdp-graphql-api-spec-v1&id=122362), which includes the **Try it** online editor

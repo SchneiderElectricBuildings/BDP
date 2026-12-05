@@ -1,8 +1,8 @@
 """Print the operation table from a downloaded BDP OpenAPI specification.
 
 The Exchange developer portal is a JavaScript application behind sign-in, so the
-specification cannot be fetched by a script. Download it by hand — the portal offers JSON
-and YAML — and this reads that file.
+specification cannot be fetched by a script. Download it by hand (the portal offers JSON
+and YAML), and this reads that file.
 
 You get every operation and its parameters without clicking through the portal, derived
 from the specification rather than transcribed from it, so it cannot drift the way a

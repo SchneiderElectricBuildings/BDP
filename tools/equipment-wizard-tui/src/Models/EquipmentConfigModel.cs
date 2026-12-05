@@ -5,14 +5,14 @@ namespace EquipmentWizardTui.Models;
 
 public sealed class EquipmentConfigModel
 {
-    // Step 1 — Site + Device Group
+    // Step 1, Site + Device Group
     public string? SelectedSiteId { get; set; }
     public string? SelectedSiteName { get; set; }
     public string? SourceId { get; set; }             // DeviceGroup id
     public string? PointGroupReferenceId { get; set; } // DeviceGroup referenceId
     public string? SelectedDeviceGroupName { get; set; }
 
-    // Step 2 — Equipment
+    // Step 2, Equipment
     public string? EquipmentReferenceId { get; set; }
     public string? VendorId { get; set; }
     public string? EquipmentExactType { get; set; }
@@ -20,12 +20,12 @@ public sealed class EquipmentConfigModel
     public string? EquipmentName { get; set; }
     public string? LocatedInReferenceId { get; set; }
 
-    // Step 2 — Location cascade
+    // Step 2, Location cascade
     public string? SelectedBuildingId { get; set; }
     public string? SelectedFloorId { get; set; }
     public string? SelectedSpaceId { get; set; }
 
-    // Step 3 — Point
+    // Step 3, Point
     public string? PointReferenceId { get; set; }
     public bool PointReferenceIdManuallyEdited { get; set; }
     public string? PointExactType { get; set; }
@@ -37,18 +37,18 @@ public sealed class EquipmentConfigModel
     public bool Step1Valid =>
         !string.IsNullOrEmpty(SourceId) && !string.IsNullOrEmpty(PointGroupReferenceId);
 
-    // Step 2 — Equipment fields only
+    // Step 2, Equipment fields only
     public bool Step2Valid =>
         !string.IsNullOrEmpty(EquipmentReferenceId) &&
         !string.IsNullOrEmpty(VendorId) &&
         !string.IsNullOrEmpty(EquipmentExactType) &&
         !string.IsNullOrEmpty(EquipmentName);
 
-    // Step 3 — Location
+    // Step 3, Location
     public bool Step3Valid =>
         !string.IsNullOrEmpty(LocatedInReferenceId);
 
-    // Step 4 — Point
+    // Step 4, Point
     public bool Step4Valid =>
         !string.IsNullOrEmpty(PointReferenceId) &&
         !string.IsNullOrEmpty(PointExactType) &&
