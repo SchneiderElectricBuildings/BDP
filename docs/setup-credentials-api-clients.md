@@ -33,8 +33,7 @@ when you are working from an API collection file, see
 
    Add a new secret named `BDP_API_TOKEN` and paste the token value.
 
-   > Screenshot placeholder — adding a BDP_API_TOKEN secret
-   > ![Add secret placeholder](assets/vault-add-secret.png)
+   ![Adding a BDP_API_TOKEN secret](assets/vault-add-secret.png)
 
 3. Reference the secret directly from the collection, instead of typing the token
    value.
@@ -45,8 +44,7 @@ when you are working from an API collection file, see
      environment or collection variable named `BDP_API_TOKEN`, set its value from the
      vault entry, and reference it as `{{BDP_API_TOKEN}}` instead.
 
-   > Screenshot placeholder — collection variable referencing the secret
-   > ![Reference secret placeholder](assets/vault-reference-variable.png)
+   ![Collection variable referencing the secret](assets/vault-reference-variable.png)
 
 4. Verify nothing sensitive is included when you export.
 

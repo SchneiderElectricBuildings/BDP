@@ -16,9 +16,9 @@ Table – HTTP responses
 | **403 Forbidden**, JSON body | Token valid, but your consumer is not authorized for that data | Check your subscription rule and your company's site authorization with your Schneider Electric representative |
 | **403 Forbidden**, HTML error page | Refused *in front of* the API, the request never arrived | Not a credentials problem. Use the **Try it** explorer on Exchange, or reduce the request size. See below |
 | **400 Unsupported API Version** | `X-Api-Version` is not `2.0` or `3.0` | Send `3.0` |
-| **400** with a GraphQL `errors` array | The API answered — a real query error | Read the message; it says what is wrong |
+| **400** with a GraphQL `errors` array | The API answered (a real query error) | Read the message; it says what is wrong |
 | **429 Too Many Requests** | You are calling faster than the API will serve | Back off and retry with exponential backoff; a plain retry loop makes it worse |
-| **504 Gateway Time-out** | The request did not complete in time | Retry with backoff. Narrow the request — a filter or a smaller page — if it recurs |
+| **504 Gateway Time-out** | The request did not complete in time | Retry with backoff. Narrow the request (a filter or a smaller page) if it recurs |
 
 Every REST operation can answer `429` and `504`, so a polling client needs backoff before
 it needs anything else.
@@ -33,7 +33,7 @@ Most 400 responses are a **bare JSON array of message strings**, not an object:
 ```
 
 Only a few operations return the object form with `title` and `errors`. Branch on the
-parsed type before indexing it — a client that reaches straight for `["title"]` raises on
+parsed type before indexing it. A client that reaches straight for `["title"]` raises on
 the common case.
 
 ### Telling the two 403s apart
@@ -59,9 +59,9 @@ Table – Silent failures
 | **200 with an empty result** | Your subscription rule is missing, or filters out everything | Ask for the rule to be created or widened |
 | **Stream connects, no messages arrive** | Same, a consumer with no rule authenticates perfectly and receives nothing | Ask for a subscription rule on that consumer |
 | **Stream client hangs, no error at all** | Using AMQP over WebSockets without `websocket-client` installed | `pip install websocket-client`. See below |
-| **Values arrive with no names or location** | The rule was created **Without Context** | Either resolve identifiers over the API, or ask for a rule with context. On streaming, also check the consumer's **Telemetry Payload** field selection — that is a portal setting a PartnerAdmin can change, not a rule change |
-| **`floorId` or `spaceId` is null and your client breaks** | Not every point sits in a room | Equipment can sit on a building, and a point can have no equipment at all. Treat every level below the site as optional — see [graphql-quickstart](../examples/graphql-quickstart-python/) |
-| **Another application stopped receiving** | Two clients sharing one consumer group | Give each application its own consumer group — they are not a load balancer. Consumer groups belong to the hub: read the ones you have from `GET /api/EventHubs`, and ask your Schneider Electric representative to add one if you need another |
+| **Values arrive with no names or location** | The rule was created **Without Context** | Either resolve identifiers over the API, or ask for a rule with context. On streaming, also check the consumer's **Telemetry Payload** field selection; that is a portal setting a PartnerAdmin can change, not a rule change |
+| **`floorId` or `spaceId` is null and your client breaks** | Not every point sits in a room | Equipment can sit on a building, and a point can have no equipment at all. Treat every level below the site as optional (see [graphql-quickstart](../examples/graphql-quickstart-python/)) |
+| **Another application stopped receiving** | Two clients sharing one consumer group | Give each application its own consumer group. They are not a load balancer. Consumer groups belong to the hub: read the ones you have from `GET /api/EventHubs`, and ask your Schneider Electric representative to add one if you need another |
 | **Ingress returns 2xx, nothing appears** | An identifier is unknown, or the point group is not commissioned | A 2xx is IoT Hub accepting the message, not the platform ingesting it. Verify identifiers against the point group and confirm in the portal |
 
 ### The silent WebSocket hang

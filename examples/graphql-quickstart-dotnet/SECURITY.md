@@ -31,7 +31,7 @@ TLS certificate validation is left at the runtime default and is never disabled.
 Three types of requests:
 
 1. **Token check:** REST `GET /api/Sites` on the same host, to verify the token is
-   accepted. This is separate because the GraphQL schema is public — a successful
+   accepted. This is separate because the GraphQL schema is public, so a successful
    introspection proves nothing about token validity.
 2. **Root queries:** GraphQL introspection of the root `__schema` and `queryType`.
 3. **Type detail:** GraphQL lookup of a single type when `--type` is passed.

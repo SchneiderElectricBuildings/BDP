@@ -1,6 +1,6 @@
 {
   "info": {
-    "_postman_id": "7c1d5e2a-4b8f-4e36-9a1d-3f2b6c8e9d41",
+    "_postman_id": "00000000-0000-0000-0000-000000000000",
     "name": "BDP - Retrieve Auth Token",
     "description": "Requests a Building Data Platform API access token with the OAuth 2.0 client\ncredentials flow (Postman Collection Format v2.1), then uses it for one REST call.\nImport it into Postman, Insomnia, Bruno, or another compatible client.\n\nSetup:\n1. Retrieve the Tenant ID, Client ID, Client Secret, and Scopes from the BDP Portal\n   (see docs/retrieve-client-credentials.md).\n2. Import this collection (see docs/importing-api-collections.md).\n3. Store each value as a vault/secret entry in your client: `BDP_TENANT_ID`,\n   `BDP_CLIENT_ID`, `BDP_CLIENT_SECRET`, and `BDP_SCOPES`\n   (see docs/setup-credentials-api-clients.md). Requests reference them as\n   `{{vault:NAME}}`, never as plain collection variables.\n4. Run `Get Access Token`, which stores the token in the `accessToken` variable,\n   then run `List Sites`.\n\nAccess tokens are short-lived by design; run `Get Access Token` again when calls\nstart returning 401.",
     "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"

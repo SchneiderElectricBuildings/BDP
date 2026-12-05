@@ -361,7 +361,7 @@ async Task<JsonDocument> PostAsync(
             if (body.Contains("Application-Gateway", StringComparison.OrdinalIgnoreCase))
             {
                 throw new GatewayRefused(
-                    $"HTTP {(int)response.StatusCode} from the gateway — the request never reached the API"
+                    $"HTTP {(int)response.StatusCode} from the gateway; the request never reached the API"
                 );
             }
 

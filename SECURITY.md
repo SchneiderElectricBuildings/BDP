@@ -58,7 +58,7 @@ they are worth keeping when you copy one:
   `eventhub-consumer` has a dependency.
 - **Every script terminates on its own** and returns a meaningful exit code, so it drops
   into a smoke test or a CI step unchanged.
-- **Errors say which layer failed** — credentials, configuration, network or code.
+- **Errors say which layer failed:** credentials, configuration, network or code.
 
 Each example also ships its own `SECURITY.md` describing what that example touches; use
 one as a template for your own.
@@ -90,7 +90,7 @@ Applications you build against the platform are not covered by the platform's se
 response process. As the author you are responsible for:
 
 - Addressing vulnerabilities in your own code.
-- Monitoring your dependencies for known CVEs — including the Azure Event Hub SDK the
+- Monitoring your dependencies for known CVEs, including the Azure Event Hub SDK the
   streaming example uses, and the Azure IoT SDK if you adopt it for a production
   connector.
 - Validating and bounding data received from the platform before acting on it, and

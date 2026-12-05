@@ -8,7 +8,7 @@ The Event Hub belongs to the **consumer**, not to the partner, which is why runn
 
 ## What a Message Looks Like
 
-Each run replays from the start of the retained stream. This is useful when you are confirming credentials, but not what you want in a service — a restart would reprocess everything it already handled.
+Each run replays from the start of the retained stream. This is useful when you are confirming credentials, but not what you want in a service. A restart would reprocess everything it already handled.
 
 Example output from a consumer run:
 

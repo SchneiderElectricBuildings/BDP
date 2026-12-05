@@ -23,7 +23,7 @@ Table – Connections
 
 | Connection | Protocol | Port | Authentication |
 | --- | --- | --- | --- |
-| REST `/api/Sites` — token check | HTTPS | 443 | `Authorization: Bearer <token>`, `X-Api-Version: 3.0` |
+| REST `/api/Sites` (token check) | HTTPS | 443 | `Authorization: Bearer <token>`, `X-Api-Version: 3.0` |
 | GraphQL endpoint | HTTPS | 443 | `Authorization: Bearer <token>` |
 
 - Both are HTTPS and certificate validation is left at Python's default. The example never

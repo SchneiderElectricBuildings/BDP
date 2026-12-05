@@ -14,7 +14,7 @@ guessing:
   second place to get it wrong.
 
 Every run replays from the start of the retained stream. That is the right default for
-a check you run once, and the wrong one for a service — see the README.
+a check you run once, and the wrong one for a service (see the README).
 
 Usage:
     pip install -r requirements.txt
@@ -99,7 +99,7 @@ def main(argv: list[str] | None = None) -> int:
 
     if args.transport == "websockets":
         # The SDK needs websocket-client for this transport. If it is missing it does
-        # not raise — it swallows the ImportError inside its load-balancing loop and
+        # not raise; it swallows the ImportError inside its load-balancing loop and
         # retries every ~30 seconds forever, so the script simply hangs with no output.
         # Checking here converts a silent hang into one line telling you what to install.
         try:

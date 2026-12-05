@@ -128,7 +128,7 @@ The script exits non-zero and says so rather than hanging. In order of likelihoo
 
 1. **Your consumer has no subscription rule**, or the rule filters out everything. It authenticates fine and receives nothing, this is the most common cause by a wide margin.
 2. **Your company is not authorized for the site**, so there is no data to subscribe to.
-3. **Another application is reading the same consumer group.** Event Hub consumer groups are not a load balancer; give each application its own with `--consumer-group`. The groups belong to the hub — read the ones you have from `GET /api/EventHubs`, and ask your Schneider Electric representative to add one if you need another.
+3. **Another application is reading the same consumer group.** Event Hub consumer groups are not a load balancer; give each application its own with `--consumer-group`. The groups belong to the hub. Read the ones you have from `GET /api/EventHubs`, and ask your Schneider Electric representative to add one if you need another.
 4. **Port 5671 is blocked.** Use `--transport websockets`, which goes over 443.
 5. **You passed `--from-latest` on a quiet stream.** It skips everything already retained, so a stream that is working but idle looks identical to one that is empty. Drop the flag to replay what is there.
 6. **The connection string belongs to a different consumer.** It authenticates perfectly and delivers that consumer's data, which may be none of yours. Check the consumer name in the portal against the one you meant.
