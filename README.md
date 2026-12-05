@@ -97,3 +97,5 @@ See [SECURITY.md](SECURITY.md) for vulnerability reporting and for the credentia
 Copyright &copy; 2026 Schneider Electric. All rights reserved.
 
 The examples and documentation in this starter pack are released under the [MIT License](LICENSE), so you are free to use, copy, and modify them in your own projects, including commercial ones.
+
+The MIT License applies solely to the materials contained in this repository, being the documentation, the examples, the tools, and their tests. It does not apply to, and grants no rights in or to, the EcoStruxure&trade; Building Data Platform service, its APIs, or any other Schneider Electric software, service, or documentation obtained outside this repository. Use of the APIs and related developer tools is governed by the [Schneider Electric API & Developer Terms of Use](TERMS-OF-USE.md), and production use of EcoStruxure&trade; Building Data Platform requires a subscription or other agreement granted by Schneider Electric or its authorized distributor. Applications built from the examples may be used in production under that agreement.
